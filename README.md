@@ -7,7 +7,7 @@ The player has **7 attempts** to guess the secret number between **1 and 100**. 
 
 ## 🚀 Live Demo
 
-[🔗 Play the Game Now](#) *(Replace `#` with your GitHub Pages or hosted link)*
+[🔗 Play the Game Now](https://shreya227108.github.io/Number_Guess_Game/) *(Replace `#` with your GitHub Pages or hosted link)*
 
 ---
 
